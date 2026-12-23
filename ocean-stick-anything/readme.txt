@@ -1,9 +1,9 @@
 === Ocean Stick Anything ===
-Contributors: oceanwp, apprimit, wpfleek
+Contributors: oceanwp, apprimit, wpfleek, benjaminprojas, cristianrossi
 Tags: stick, sticky, stick anything, oceanwp
 Requires at least: 5.6
-Tested up to: 7.1
-Stable tag: 2.1.1
+Tested up to: 7.2
+Stable tag: 2.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -31,62 +31,11 @@ This plugin will only work with the [OceanWP](https://oceanwp.org/) theme. You a
 
 == Changelog ==
 
+= 2.1.2 - DEC 23 2026 =
+- Improved: Admin: The stylesheet loading conditions and logic.
+- Updated: Compatibility: WordPress 7.2.
+- Fixed: Scripts: The scripts load with the current plugin version, so browsers get the new files after an update.
+- Fixed: Sticky Elements: An invalid CSS selector stopped every element from sticking. Invalid selectors are now skipped and the others still stick.
+
 = 2.1.1 - AUG 18 2026 =
-- Added: Compatibility: WordPress 7.1.
-
-= 2.1.0 - MAY 20 2026 =
-- Updated: Compatibility: WordPress version number.
-
-= 2.0.9 - MAY 19 2025 =
-- Updated: Compatibility: WordPress version number.
-
-= 2.0.8 - MAY 22 2024 =
-- Updated: Compatibility: WordPress version number.
-
-= 2.0.7 - SEP 6 2023 =
-- Updated: Compatibility: WordPress version number.
-
-= 2.0.6 - MAY 23 2023 =
-- Fixed: Warning: Use of undefined constant OE_ADMIN_PANEL_HOOK_PREFIX.
-- Added: Compatibility: PHP 8.2.6: Creation of dynamic property Ocean_Stick_Anything::$plugin_path and Ocean_Stick_Anything::$plugin_url is deprecated.
-
-= 2.0.5 - MAR 29 2023 =
-- Updated: Version numbers for compatibility.
-
-= 2.0.4 =
-- Improved: Theme Panel.
-
-= 2.0.3 =
-- Updated: WordPress version number for compatibility.
-
-= 2.0.2 =
-- Improved: Scripts dependencies.
-
-= 2.0.1 =
-- Fixed: Widgets admin page issue.
-
-= 2.0.0 =
-- Added: Vanilla JS.
-
-= 1.0.6 =
-- Fixed: Warning: Use of undefined constant OE_ADMIN_PANEL_HOOK_PREFIX.
-- Fixed: Offset Settings don't function #1
-
-= 1.0.5 =
-- Added: Version updated for WordPress 5.7.
-
-= 1.0.4 =
-- Added: Version updated for WordPress 5.4.
-
-= 1.0.3 =
-- Added: Codes for the Freemius switch.
-- Fixed: Small error issue.
-
-= 1.0.2 =
-- Fixed: Extra bracket in the data offset in the body tag.
-
-= 1.0.1 =
-- Tweak: Sticky script improved, the sticky can be destroyed on window resize.
-
-= 1.0.0 =
-- Initial release.
+- All previous changelogs available at: https://docs.oceanwp.org/article/657-ocean-stick-anything-changelog

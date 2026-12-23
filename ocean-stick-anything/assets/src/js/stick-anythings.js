@@ -50,7 +50,7 @@ class OW_StickAnythings extends OW_Base {
         const settings = this.getSettings();
         const options = settings.options;
         const topOffset = settings.topOffset;
-        const $stickyElements = jQuery(options.stickElements);
+        const $stickyElements = this.getStickyElements(options.stickElements);
 
         $stickyElements.stick_in_parent({
             offset_top: topOffset,
@@ -58,6 +58,36 @@ class OW_StickAnythings extends OW_Base {
 
         if (!!options.unStick && window.innerWidth <= options.unStick) {
             $stickyElements.trigger("sticky_kit:detach");
+        }
+    }
+
+    /**
+     * The elements of the saved selector list. jQuery throws on a selector it cannot
+     * read, which stopped this script and left every element unstuck. Then each part
+     * of the comma-separated list is tried on its own, and the valid parts still stick.
+     *
+     * @param {string} selector Comma-separated CSS selectors.
+     * @return {jQuery} The matching elements, possibly none.
+     */
+    getStickyElements(selector) {
+        try {
+            return jQuery(selector);
+        } catch (error) {
+            let $elements = jQuery();
+
+            String(selector)
+                .split(",")
+                .map((part) => part.trim())
+                .filter((part) => part !== "")
+                .forEach((part) => {
+                    try {
+                        $elements = $elements.add(jQuery(part));
+                    } catch (partError) {
+                        // Not a valid selector: skip it.
+                    }
+                });
+
+            return $elements;
         }
     }
 

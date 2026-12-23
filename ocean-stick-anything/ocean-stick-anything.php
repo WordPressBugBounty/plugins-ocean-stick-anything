@@ -3,11 +3,11 @@
  * Plugin Name:         Ocean Stick Anything
  * Plugin URI:          https://oceanwp.org/extension/ocean-stick-anything/
  * Description:         A simple plugin to stick anything you want on your site.
- * Version:             2.1.1
+ * Version:             2.1.2
  * Author:              OceanWP
  * Author URI:          https://oceanwp.org/
  * Requires at least:   5.6
- * Tested up to:        7.1
+ * Tested up to:        7.2
  * License:             GPLv2 or later
  * License URI:         https://www.gnu.org/licenses/gpl-2.0.html
  *
@@ -22,6 +22,13 @@
 // Exit if accessed directly.
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
+}
+
+/**
+ * Plugin version. Keep it the same as the Version line of the header above.
+ */
+if ( ! defined( 'OSA_VERSION' ) ) {
+	define( 'OSA_VERSION', '2.1.2' );
 }
 
 /**
@@ -73,6 +80,16 @@ final class Ocean_Stick_Anything {
 	public $version;
 
 	/**
+	 * Hook suffix of the Stick Elements page, as add_submenu_page() returned it. Empty until
+	 * the page is added, and when the user cannot see it.
+	 *
+	 * @var     string
+	 * @access  private
+	 * @since   2.1.2
+	 */
+	private static $page_hook = '';
+
+	/**
 	 * The plugin url.
 	 *
 	 * @var     string
@@ -109,7 +126,7 @@ final class Ocean_Stick_Anything {
 		$this->token       = 'ocean-stick-anything';
 		$this->plugin_url  = plugin_dir_url( __FILE__ );
 		$this->plugin_path = plugin_dir_path( __FILE__ );
-		$this->version     = '2.0.8';
+		$this->version     = OSA_VERSION;
 
 		register_activation_hook( __FILE__, array( $this, 'install' ) );
 
@@ -251,7 +268,7 @@ final class Ocean_Stick_Anything {
 	 */
 	public function add_page() {
 
-		add_submenu_page(
+		self::$page_hook = (string) add_submenu_page(
 			'oceanwp',
 			esc_html__( 'Stick Elements', 'ocean-stick-anything' ),
 			esc_html__( 'Stick Elements', 'ocean-stick-anything' ),
@@ -447,7 +464,9 @@ final class Ocean_Stick_Anything {
 			return;
 		}
 
-		if ( ! class_exists( 'Ocean_Extra' ) && OE_ADMIN_PANEL_HOOK_PREFIX . '-stick' != $hook ) {
+		// Only on the Stick Elements page. Its hook comes from add_submenu_page(): the
+		// "OceanWP" menu makes it oceanwp_page_oceanwp-panel-stick.
+		if ( '' === self::$page_hook || self::$page_hook !== $hook ) {
 			return;
 		}
 

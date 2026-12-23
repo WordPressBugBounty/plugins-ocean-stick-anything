@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ocean Stick Anything 2.1.1\n"
+"Project-Id-Version: Ocean Stick Anything 2.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ocean-stick-anything\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-18T10:11:20+00:00\n"
+"POT-Creation-Date: 2026-12-21T18:04:22+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ocean-stick-anything\n"
@@ -39,69 +39,69 @@ msgstr ""
 msgid "https://oceanwp.org/"
 msgstr ""
 
-#: ocean-stick-anything.php:155
-#: ocean-stick-anything.php:164
+#: ocean-stick-anything.php:172
+#: ocean-stick-anything.php:181
 msgid "Cheatin&#8217; huh?"
 msgstr ""
 
-#: ocean-stick-anything.php:256
-#: ocean-stick-anything.php:257
+#: ocean-stick-anything.php:273
+#: ocean-stick-anything.php:274
 msgid "Stick Elements"
 msgstr ""
 
-#: ocean-stick-anything.php:292
+#: ocean-stick-anything.php:309
 msgid "Stick Anything"
 msgstr ""
 
-#: ocean-stick-anything.php:293
+#: ocean-stick-anything.php:310
 msgid "On this page, you can stick any element of your site just by adding the elements in the input."
 msgstr ""
 
-#: ocean-stick-anything.php:314
+#: ocean-stick-anything.php:331
 msgid "Stick"
 msgstr ""
 
-#: ocean-stick-anything.php:318
+#: ocean-stick-anything.php:335
 #, php-format
 msgid "You need to add your CSS selector in the Elements field, %1$sfollow this article%2$s to know how to get a CSS selector."
 msgstr ""
 
-#: ocean-stick-anything.php:329
+#: ocean-stick-anything.php:346
 msgid "Elements"
 msgstr ""
 
-#: ocean-stick-anything.php:334
+#: ocean-stick-anything.php:351
 msgid "Add the element(s) you want to stick separated by a comma. If you want to stick the sidebar, add \".widget-area\"."
 msgstr ""
 
-#: ocean-stick-anything.php:340
+#: ocean-stick-anything.php:357
 msgid "Offset (px)"
 msgstr ""
 
-#: ocean-stick-anything.php:345
+#: ocean-stick-anything.php:362
 msgid "Add a space in pixels between the top of the page and the sticky element ."
 msgstr ""
 
-#: ocean-stick-anything.php:354
+#: ocean-stick-anything.php:371
 msgid "Responsive"
 msgstr ""
 
-#: ocean-stick-anything.php:357
+#: ocean-stick-anything.php:374
 msgid "Here you can choose to un-stick the element(s) when your screen is smaller."
 msgstr ""
 
-#: ocean-stick-anything.php:364
+#: ocean-stick-anything.php:381
 msgid "Un-stick From (px)"
 msgstr ""
 
-#: ocean-stick-anything.php:400
+#: ocean-stick-anything.php:417
 msgid "OceanWP Pro Bundle"
 msgstr ""
 
-#: ocean-stick-anything.php:402
+#: ocean-stick-anything.php:419
 msgid "The OceanWP Pro Bundle is a must-have for any type of website. Boost and level up your website with various impressive and flexible functionalities, including the Sticky Header and Sticky Footer."
 msgstr ""
 
-#: ocean-stick-anything.php:403
+#: ocean-stick-anything.php:420
 msgid "Read More"
 msgstr ""
